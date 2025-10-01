@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx-deployment
+spec:
+  template:
+    metadata:
+      name: nginx-pod
+      labels:
+        stack: frontend
+    spec:
+      containers:
+       - name: nginx-contianer
+         image: nginx:latest
+  replicas: 3
+  selector:
+    matchLabels:
+      stack: frontend
+

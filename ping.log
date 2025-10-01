@@ -1,0 +1,11 @@
+Pinging google.com...
+PING google.com (142.250.75.142) 56(84) bytes of data.
+64 bytes from tztlva-ad-in-f14.1e100.net (142.250.75.142): icmp_seq=1 ttl=113 time=150 ms
+64 bytes from tztlva-ad-in-f14.1e100.net (142.250.75.142): icmp_seq=2 ttl=113 time=147 ms
+64 bytes from tztlva-ad-in-f14.1e100.net (142.250.75.142): icmp_seq=3 ttl=113 time=151 ms
+64 bytes from tztlva-ad-in-f14.1e100.net (142.250.75.142): icmp_seq=4 ttl=113 time=148 ms
+64 bytes from tztlva-ad-in-f14.1e100.net (142.250.75.142): icmp_seq=5 ttl=113 time=157 ms
+
+--- google.com ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4005ms
+rtt min/avg/max/mdev = 147.223/150.552/156.953/3.464 ms
